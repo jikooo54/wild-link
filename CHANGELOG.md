@@ -4,3 +4,4 @@
 - 2024-12-05: add initial project scaffold
 - 2024-12-20: refactor contract for gas efficiency
 - 2024-12-20: configure hardhat network
+- 2024-12-22: clean up unused imports
