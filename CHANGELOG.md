@@ -6,3 +6,4 @@
 - 2024-12-20: configure hardhat network
 - 2024-12-22: clean up unused imports
 - 2024-12-22: add opensea metadata fields
+- 2024-12-26: add security notes
