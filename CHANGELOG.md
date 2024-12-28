@@ -8,3 +8,4 @@
 - 2024-12-22: add opensea metadata fields
 - 2024-12-26: add security notes
 - 2024-12-26: style landing page
+- 2024-12-28: fix nonce handling in mint
