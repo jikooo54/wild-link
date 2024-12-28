@@ -9,3 +9,4 @@
 - 2024-12-26: add security notes
 - 2024-12-26: style landing page
 - 2024-12-28: fix nonce handling in mint
+- 2024-12-28: tweak gas limits in config
