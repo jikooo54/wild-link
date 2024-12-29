@@ -11,3 +11,4 @@
 - 2024-12-28: fix nonce handling in mint
 - 2024-12-28: tweak gas limits in config
 - 2024-12-29: bump dependency versions
+- 2024-12-29: optimize tokenURI loop
