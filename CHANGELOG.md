@@ -12,3 +12,4 @@
 - 2024-12-28: tweak gas limits in config
 - 2024-12-29: bump dependency versions
 - 2024-12-29: optimize tokenURI loop
+- 2024-12-30: tweak gas limits in config
