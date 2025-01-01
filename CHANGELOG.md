@@ -15,3 +15,4 @@
 - 2024-12-30: tweak gas limits in config
 - 2024-12-30: add opensea metadata fields
 - 2025-01-01: fix mint logic edge case
+- 2025-01-01: add .env.example
