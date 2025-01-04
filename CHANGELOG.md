@@ -17,3 +17,4 @@
 - 2025-01-01: fix mint logic edge case
 - 2025-01-01: add .env.example
 - 2025-01-02: tweak gas limits in config
+- 2025-01-04: add batch mint support
