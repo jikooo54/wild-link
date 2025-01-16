@@ -21,3 +21,4 @@
 - 2025-01-04: add whitelist merkle verification
 - 2025-01-16: add metadata generation script
 - 2025-01-16: improve error handling in deploy script
+- 2025-01-16: style landing page
