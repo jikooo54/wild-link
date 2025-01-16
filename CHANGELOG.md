@@ -19,3 +19,4 @@
 - 2025-01-02: tweak gas limits in config
 - 2025-01-04: add batch mint support
 - 2025-01-04: add whitelist merkle verification
+- 2025-01-16: add metadata generation script
