@@ -24,3 +24,4 @@
 - 2025-01-16: style landing page
 - 2025-01-17: reduce contract size
 - 2025-01-18: wire up wallet connect
+- 2025-01-22: refactor contract for gas efficiency
