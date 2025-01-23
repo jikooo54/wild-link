@@ -27,3 +27,4 @@
 - 2025-01-22: refactor contract for gas efficiency
 - 2025-01-22: fix nonce handling in mint
 - 2025-01-22: add events for tracking
+- 2025-01-23: add tests for the allowlist
