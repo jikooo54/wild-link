@@ -32,3 +32,4 @@
 - 2025-01-23: wire up wallet connect
 - 2025-01-27: improve error handling in deploy script
 - 2025-01-27: add frontend skeleton
+- 2025-01-27: add whitelist merkle verification
