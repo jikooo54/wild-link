@@ -38,3 +38,4 @@
 - 2025-02-06: add whitelist merkle verification
 - 2025-02-07: improve error handling in deploy script
 - 2025-02-18: add .env.example
+- 2025-02-18: add pinata upload helper
