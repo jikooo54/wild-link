@@ -40,3 +40,4 @@
 - 2025-02-18: add .env.example
 - 2025-02-18: add pinata upload helper
 - 2025-02-20: fix nonce handling in mint
+- 2025-02-20: document deployment steps
