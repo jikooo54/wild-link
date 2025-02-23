@@ -45,3 +45,4 @@
 - 2025-02-22: document deployment steps
 - 2025-02-23: add frontend skeleton
 - 2025-02-23: document deployment steps
+- 2025-02-23: add frontend skeleton
