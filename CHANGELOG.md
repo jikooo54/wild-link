@@ -53,3 +53,4 @@
 - 2025-03-02: improve error handling in deploy script
 - 2025-03-02: style landing page
 - 2025-03-10: wire up wallet connect
+- 2025-03-11: fix royalty calculation
