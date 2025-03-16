@@ -57,3 +57,4 @@
 - 2025-03-12: clean up unused imports
 - 2025-03-16: reduce contract size
 - 2025-03-16: add tests for the allowlist
+- 2025-03-16: update license headers
