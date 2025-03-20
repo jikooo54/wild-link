@@ -59,3 +59,4 @@
 - 2025-03-16: add tests for the allowlist
 - 2025-03-16: update license headers
 - 2025-03-19: fix nonce handling in mint
+- 2025-03-20: optimize tokenURI loop
